@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "641201150788",
+    "firebase_url": "https://locationtracker-8a807-default-rtdb.firebaseio.com",
+    "project_id": "locationtracker-8a807",
+    "storage_bucket": "locationtracker-8a807.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641201150788:android:ff62a909eb81ea09aa9511",
+        "android_client_info": {
+          "package_name": "com.example.adminapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASwOkWVYE8cxGWScUTgSalCE-cKM9gsKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641201150788:android:e510f28930df69d2aa9511",
+        "android_client_info": {
+          "package_name": "com.example.locationtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASwOkWVYE8cxGWScUTgSalCE-cKM9gsKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
